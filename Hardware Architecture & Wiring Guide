@@ -1,0 +1,93 @@
+# Hardware Architecture & Wiring Guide
+
+This project was built and tested across **two distinct hardware configurations**, both equipped with a **CC1101 Sub-GHz RF module** and running custom **Bruce Firmware** with USB Serial telemetry:
+
+1. **Display Setup (ESP32-WROOM — Marauder Mini Profile):** Features an onboard TFT display, CC1101 module, and external pull-up resistors for buttonless operation.
+2. **Headless Multi-RF Setup (ESP32-S3 N16R8):** No physical display; controlled via WebUI/Serial and equipped with both **CC1101** and **NRF24L01+** on **independent SPI buses**.
+
+---
+
+## 1. Display Setup: ESP32-WROOM (Marauder Mini)
+
+![ESP32-WROOM Display Setup](./esp32_wroom_setup.jpg)
+
+### CC1101 Wiring (ESP32-WROOM)
+| CC1101 Pin | ESP32-WROOM Pin | Notes |
+| :--- | :--- | :--- |
+| **VCC** | `3.3V` | Never connect to 5V |
+| **GND** | `GND` | Common ground |
+| **SCK** | `GPIO18` | SPI Clock |
+| **MISO** | `GPIO19` | SPI MISO |
+| **MOSI** | `GPIO23` | SPI MOSI |
+| **CSN / CS** | `GPIO27` | Chip Select |
+| **GDO0 (IO0)** | `GPIO25` | Async RX/TX Data |
+
+### Buttonless / Joystickless Operation (10 kΩ Pull-Up Mod)
+The **Marauder Mini** firmware profile expects 5 active-LOW directional/selection buttons. Because **GPIO 34, 35, 36, and 39** on the ESP32-WROOM lack internal pull-up resistors, leaving them floating causes electrical noise to trigger phantom inputs—resulting in continuous menu scrolling and conflicts with **WebUI Navigator** commands.
+
+To operate the display-equipped board reliably without physical buttons or a joystick, all 5 input pins are tied `HIGH` using external **10 kΩ pull-up resistors** to the **3.3V** rail:
+
+| Function | ESP32-WROOM Pin | Connection |
+| :--- | :--- | :--- |
+| **Enter / Select** | `GPIO34` | `10 kΩ` resistor → `3.3V` |
+| **Up** | `GPIO36 (VP)` | `10 kΩ` resistor → `3.3V` |
+| **Down** | `GPIO35` | `10 kΩ` resistor → `3.3V` |
+| **Right** | `GPIO39 (VN)` | `10 kΩ` resistor → `3.3V` |
+| **Left / Back** | `GPIO13` | `10 kΩ` resistor → `3.3V` |
+
+> **Note:** The 3.3V ends of the resistors can share a common rail, but each GPIO pin must have its own separate resistor. Never connect these pins to 5V.
+
+---
+
+## 2. Headless Setup: ESP32-S3 (N16R8) — CC1101 + NRF24L01+
+
+![ESP32-S3 Headless Setup](./esp32_s3_setup.jpg)
+
+During testing, sharing a single SPI bus between CC1101 and NRF24L01+ caused initialization conflicts (`ERR: NRF24 not found`). Additionally, using `GPIO9` for CC1101 `GDO0` prevented RMT pulse capture in Scan/Copy mode. Moving **CC1101 GDO0 to `GPIO8`** and assigning **NRF24L01+ to a completely separate SPI bus** resolved both issues permanently.
+
+### CC1101 Wiring (ESP32-S3 — SPI Bus 1)
+| CC1101 Pin | ESP32-S3 Pin | Bruce WebUI Pin Setting |
+| :--- | :--- | :--- |
+| **VCC** | `3.3V` | — |
+| **GND** | `GND` | — |
+| **SCK** | `GPIO12` | `SCK: 12` |
+| **MISO** | `GPIO13` | `MISO: 13` |
+| **MOSI** | `GPIO11` | `MOSI: 11` |
+| **CSN / CS** | `GPIO10` | `CS: 10` |
+| **GDO0** | `GPIO8` | `CE/GDO0: 8` |
+| **GDO2** | Not Connected | `NC/GDO2: -1` |
+
+### NRF24L01+ Wiring (ESP32-S3 — SPI Bus 2)
+| NRF24L01+ Pin | ESP32-S3 Pin | Bruce WebUI Pin Setting |
+| :--- | :--- | :--- |
+| **VCC** | `3.3V` | — |
+| **GND** | `GND` | — |
+| **SCK** | `GPIO14` | `SCK: 14` |
+| **MISO** | `GPIO15` | `MISO: 15` |
+| **MOSI** | `GPIO16` | `MOSI: 16` |
+| **CSN** | `GPIO17` | `CS: 17` |
+| **CE** | `GPIO18` | `CE/GDO0: 18` |
+| **IRQ** | Not Connected | `NC/GDO2: -1` |
+
+---
+
+## 3. Power Stability & Decoupling Capacitors
+
+RF transceivers (especially the **NRF24L01+**) draw sharp current spikes during transmission and channel hopping, which can cause brownouts or SPI initialization failures on breadboards.
+
+* **Voltage:** Power both CC1101 and NRF24L01+ strictly from **`3.3V`** (never `5V`).
+* **Decoupling Capacitors:** Place the following capacitors in parallel as close as possible to the `VCC` and `GND` pins of the RF modules:
+  * **10 µF – 47 µF Electrolytic Capacitor** (`+` lead to `3.3V`, `-` lead to `GND`) to absorb current spikes.
+  * **100 nF (0.1 µF) Ceramic Capacitor** to filter high-frequency power rail noise.
+
+---
+
+## 4. Starting & Verifying WebUI via Serial Monitor
+
+For headless operation (or buttonless control on the WROOM setup), start and verify the Bruce WebUI over USB using the Arduino IDE Serial Monitor or PlatformIO Monitor:
+
+1. Open the **Serial Monitor** at **`115200` baud** with line ending set to **`New Line`**.
+2. Send the following commands **one by one**:
+
+```text
+settings wifiAtStartup 1
