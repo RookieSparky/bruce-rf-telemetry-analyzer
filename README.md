@@ -1,22 +1,17 @@
 # bruce-rf-telemetry-analyzer
 
-## ESP32-WROOM (Marauder Mini) — Butonsuz / Joysticksiz Kullanım
+## ESP32-WROOM (Marauder Mini) — Buttonless / Headless Operation
 
-Bruce Firmware'in **Marauder Mini** profili, varsayılan olarak 5 adet aktif-LOW (GND'ye çekilince tetiklenen) yön/seçim tuşu bekler. ESP32-WROOM üzerinde özellikle **GPIO 34, 35, 36 ve 39** pinlerinde dahili pull-up direnci bulunmadığı için, bu pinler boşta (floating) bırakıldığında parazit algılar; menüde kendi kendine kayma yapar ve **WebUI Navigator** komutlarıyla çakışır.
+By default, the **Marauder Mini** profile in Bruce Firmware expects 5 active-LOW directional/selection buttons (triggered when pulled to GND). Because **GPIO 34, 35, 36, and 39** on the ESP32-WROOM lack internal pull-up resistors, leaving them floating causes electrical noise to trigger phantom inputs—resulting in continuous menu scrolling and conflicts with **WebUI Navigator** commands.
 
-Fiziksel buton veya joystick kullanmadan cihazı kararlı biçimde çalıştırmak ve doğrudan WebUI üzerinden kontrol etmek için, bu 5 pinin tamamı **10 kΩ pull-up dirençleri** ile **3.3V** hattına bağlanarak sürekli `HIGH` seviyesinde tutulmuştur:
+To operate the board reliably without physical buttons or a joystick and control it directly via the WebUI, all 5 input pins are held constantly `HIGH` using external **10 kΩ pull-up resistors** connected to the **3.3V** rail:
 
-| İşlev | ESP32-WROOM Pin | Bağlantı |
+| Function | ESP32-WROOM Pin | Connection |
 | :--- | :--- | :--- |
-| **Enter / Select** | `GPIO34` | `10 kΩ` direnç → `3.3V` |
-| **Yukarı (Up)** | `GPIO36 (VP)` | `10 kΩ` direnç → `3.3V` |
-| **Aşağı (Down)** | `GPIO35` | `10 kΩ` direnç → `3.3V` |
-| **Sağ (Right)** | `GPIO39 (VN)` | `10 kΩ` direnç → `3.3V` |
-| **Sol / Geri (Left)** | `GPIO13` | `10 kΩ` direnç → `3.3V` |
+| **Enter / Select** | `GPIO34` | `10 kΩ` resistor → `3.3V` |
+| **Up** | `GPIO36 (VP)` | `10 kΩ` resistor → `3.3V` |
+| **Down** | `GPIO35` | `10 kΩ` resistor → `3.3V` |
+| **Right** | `GPIO39 (VN)` | `10 kΩ` resistor → `3.3V` |
+| **Left / Back** | `GPIO13` | `10 kΩ` resistor → `3.3V` |
 
-> **Not:** Dirençlerin 3.3V uçları ortak bağlanabilir ancak GPIO uçları birbirinden ayrı olmalıdır. Kesinlikle 5V hattı kullanılmamalıdır.
-```[cite: 6]
-
-Klasörleri bu şekilde açtıktan sonra sırayla `firmware_mod` içine yaptığımız C++ değişikliklerini ve ana `README.md` dosyasını doldurabiliriz.
-
-<FollowUp label="Klasörleri oluşturduktan sonra ana README.md dosyasını ve yapılan kod değişikliklerinin özetini hazırlamamı ister misin?" query="Evet, şimdi ana README.md dosyasını ve firmware_mod klasöründe anlatacağımız kod değişikliklerinin listesini hazırla."/>
+> **Note:** The 3.3V ends of the resistors can share a common rail, but each GPIO pin must have its own separate resistor. Never connect these pins to 5V.
