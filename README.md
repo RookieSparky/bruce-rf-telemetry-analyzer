@@ -23,5 +23,11 @@ When operating headless (without physical buttons or a display), you can start a
 2. Set the baud rate to **`115200`** and line ending to **`New Line`** (required for Bruce CLI commands to register).
 3. Send the following commands **one by one** (not on the same line):
 
+## References & Acknowledgments
+
+This project relies on the following open-source firmware and hardware ecosystems:
+
+* **[Bruce Firmware](https://github.com/BruceDevices/firmware)** – The core firmware powering this setup. You can also install it directly using the official **[Bruce Web Flasher](https://bruce.computer/flasher)**.
+* **[Espressif Systems](https://www.espressif.com/)** – For the ESP32 microcontroller platform and the [ESP32 Arduino / ESP-IDF](https://github.com/espressif) development ecosystem.
 ```text
 settings wifiAtStartup 1
