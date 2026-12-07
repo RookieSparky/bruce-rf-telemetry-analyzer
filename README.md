@@ -37,4 +37,6 @@ This project relies on the following open-source firmware and hardware ecosystem
 * **[Bruce Firmware](https://github.com/BruceDevices/firmware)** – The core firmware powering this setup. You can also install it directly using the official **[Bruce Web Flasher](https://bruce.computer/flasher)**.
 * **[Espressif Systems](https://www.espressif.com/)** – For the ESP32 microcontroller platform and the [ESP32 Arduino / ESP-IDF](https://github.com/espressif) development ecosystem.
 ```text
+<img width="634" height="475" alt="bruce4" src="https://github.com/user-attachments/assets/cf4aa1ac-c9b0-4463-8c3c-1c5dfa455e06" />
+
 webui
