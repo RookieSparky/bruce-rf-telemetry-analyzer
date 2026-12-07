@@ -1,0 +1,28 @@
+{
+  "board": {
+    "design_settings": {},
+    "layer_presets": [],
+    "viewports": []
+  },
+  "meta": {
+    "filename": "esp32_s3_rf_analyzer.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default"
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "df846c5a-7fe9-4403-9833-4b77538f540a",
+      "Root"
+    ]
+  ]
+}
