@@ -1,0 +1,28 @@
+{
+  "board": {
+    "design_settings": {},
+    "layer_presets": [],
+    "viewports": []
+  },
+  "meta": {
+    "filename": "bruce_rf_station.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default"
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "87a017ad-1871-4454-9c64-630484fa54a1",
+      "Root"
+    ]
+  ]
+}
