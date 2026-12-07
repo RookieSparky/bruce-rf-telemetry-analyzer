@@ -24,7 +24,8 @@ When operating headless (without physical buttons or a display), you can start a
 3. Send the following commands **one by one** (not on the same line):
 
    
-![esp32_wroom_setup](https://github.com/user-attachments/assets/0ab40b91-6ea2-459a-b0cc-7ec136a817ed)
+![esp32_wroom_setup](https://github.com/user-attachments/assets/7f9d22da-9d40-4fe1-af25-70178d07749a)
+
 
 
 
