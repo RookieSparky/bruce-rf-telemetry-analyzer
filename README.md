@@ -22,6 +22,8 @@ When operating headless (without physical buttons or a display), you can start a
 1. Connect the ESP32 to your PC via USB and open the **Serial Monitor**.
 2. Set the baud rate to **`115200`** and line ending to **`New Line`** (required for Bruce CLI commands to register).
 3. Send the following commands **one by one** (not on the same line):
+
+   
 ![esp32_wroom_setup](esp32_wroom_setup)
 
 ## References & Acknowledgments
