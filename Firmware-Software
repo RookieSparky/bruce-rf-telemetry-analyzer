@@ -1,10 +1,9 @@
-# Firmware
+# ⚡ Bruce Firmware
 
-This hardware setup uses **Bruce Firmware**.
+This project runs on **Bruce Firmware** for ESP32. Use the links below to access the source code or flash your device directly from your browser.
 
-## References & Acknowledgments
+[![Bruce Firmware GitHub](https://img.shields.io/badge/GitHub-BruceDevices%2Ffirmware-181717?style=for-the-badge&logo=github)](https://github.com/BruceDevices/firmware)
+[![Bruce Web Flasher](https://img.shields.io/badge/Web_Flasher-bruce.computer-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bruce.computer/flasher)
 
-This project relies on the following open-source firmware and hardware ecosystems:
-
-* **[Bruce Firmware](https://github.com/BruceDevices/firmware)** – The core firmware powering this setup. You can also install it directly using the official **[Bruce Web Flasher](https://bruce.computer/flasher)**.
-* **[Espressif Systems](https://www.espressif.com/)** – For the ESP32 microcontroller platform and the [ESP32 Arduino / ESP-IDF](https://github.com/espressif) development ecosystem.
+* **Official Repository & Source Code:** [github.com/BruceDevices/firmware](https://github.com/BruceDevices/firmware)
+* **Direct Browser Flasher:** [bruce.computer/flasher](https://bruce.computer/flasher)
