@@ -24,10 +24,10 @@ When operating headless (without physical buttons or a display), you can start a
 3. Send the following commands **one by one** (not on the same line):
 
    
-![esp32_wroom_setup](https://github.com/user-attachments/assets/7f9d22da-9d40-4fe1-af25-70178d07749a)
 
+<img width="1513" height="1172" alt="bruce2" src="https://github.com/user-attachments/assets/efac57a4-de25-420c-9c96-0ab004b6e813" />
 
-
+<img width="1642" height="1115" alt="bruce" src="https://github.com/user-attachments/assets/f15220c3-9cee-40a2-a894-3513f2d01a49" />
 
 
 ## References & Acknowledgments
