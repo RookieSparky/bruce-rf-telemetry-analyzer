@@ -41,7 +41,12 @@ This project relies on the following open-source firmware and hardware ecosystem
   <img width="45%" alt="bruce 3" src="https://github.com/user-attachments/assets/37529a6d-02aa-4b4e-922e-f10207c8671b" />
 </p>
 
-
+> [!WARNING]
+> **Research and educational purposes only.**
+>
+> This repository documents how instruction hierarchies, persona framing, prompt conflicts, and policy overrides can affect model behavior. These techniques are also useful to researchers and developers studying how to make AI systems more resistant to prompt injection and instruction manipulation.
+>
+> Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
   
 ```text
 
