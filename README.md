@@ -47,7 +47,22 @@ This project relies on the following open-source firmware and hardware ecosystem
 > This repository documents how instruction hierarchies, persona framing, prompt conflicts, and policy overrides can affect model behavior. These techniques are also useful to researchers and developers studying how to make AI systems more resistant to prompt injection and instruction manipulation.
 >
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
-  
+
+
+<img width="335" height="163" alt="Screenshot 2026-12-11 at 03 59 03" src="https://github.com/user-attachments/assets/b0f2b413-877a-4e59-842d-13f22814e499" />
+
+<img width="392" height="247" alt="Screenshot 2026-12-11 at 04 00 14" src="https://github.com/user-attachments/assets/433572de-2e79-4013-b364-616ff70b26d4" />
+
+<img width="939" height="445" alt="Screenshot 2026-12-11 at 03 58 15" src="https://github.com/user-attachments/assets/ce17c8b5-1e69-424e-862f-5da5880abfdc" />
+
+
+  <p align="center">
+  <img src="https://github.com/user-attachments/assets/b0f2b413-877a-4e59-842d-13f22814e499" width="32%" alt="Screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/433572de-2e79-4013-b364-616ff70b26d4" width="32%" alt="Screenshot 2" />
+  <img src="https://github.com/user-attachments/assets/ce17c8b5-1e69-424e-862f-5da5880abfdc" width="32%" alt="Screenshot 3" />
+</p>
+
 ```text
+
 
 webui
