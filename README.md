@@ -1,5 +1,5 @@
 # bruce-rf-telemetry-analyzer
-
+Flipper Zero-inspired ESP32 multi-RF platform running Bruce Firmware. Integrates Sub-GHz CC1101 and 2.4GHz NRF24 modules for wireless spectrum analysis, signal testing, and RF interference/jamming research with buttonless serial WebUI telemetry. Working photos in the READ.me .
 ## ESP32-WROOM (Marauder Mini) — Buttonless / Headless Operation
 
 By default, the **Marauder Mini** profile in Bruce Firmware expects 5 active-LOW directional/selection buttons (triggered when pulled to GND). Because **GPIO 34, 35, 36, and 39** on the ESP32-WROOM lack internal pull-up resistors, leaving them floating causes electrical noise to trigger phantom inputs—resulting in continuous menu scrolling and conflicts with **WebUI Navigator** commands.
@@ -23,7 +23,14 @@ When operating headless (without physical buttons or a display), you can start a
 2. Set the baud rate to **`115200`** and line ending to **`New Line`** (required for Bruce CLI commands to register).
 3. Send the following commands **one by one** (not on the same line):
 
-   
+MIT License
+Copyright (c) 2026 RookieSparky
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files...
+   ## Attribution
+
+If you use or adapt this project, attribution to the original
+author, Utku Gül, is appreciated.
 
 <img width="1513" height="1172" alt="bruce2" src="https://github.com/user-attachments/assets/efac57a4-de25-420c-9c96-0ab004b6e813" />
 
