@@ -36,7 +36,8 @@ author, RookieSparky, is appreciated.
 
 <img width="1642" height="1115" alt="bruce" src="https://github.com/user-attachments/assets/f15220c3-9cee-40a2-a894-3513f2d01a49" />
 
-<img width="1467" height="1021" alt="Ekran görüntüsü 2026-12-11 161045" src="https://github.com/user-attachments/assets/92b93b58-aa01-43c5-8456-3ecb1259b733" />
+<img width="1642" height="1106" alt="Ekran görüntüsü 2026-12-11 161107" src="https://github.com/user-attachments/assets/52394951-6dba-41d1-8dab-712b793d4071" />
+
 <img width="1817" height="1120" alt="Ekran görüntüsü 2026-12-11 161021" src="https://github.com/user-attachments/assets/ceac83dd-bdfc-408e-aaa9-198622c708b4" />
 
 ## References & Acknowledgments
