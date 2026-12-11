@@ -63,7 +63,7 @@ Working RSSI module cc1101:
   <img src="https://github.com/user-attachments/assets/936da6d1-c9fc-45da-8a38-2c057390f3e2" height="220" alt="RF Telemetry Prototype 2" />
 </p>
 
-
+Artificial intelligence description: AI assistance was utilized throughout all stages of the project—excluding the initial ideation phase—including the physical integration and coding steps.
 ```text
 
 
