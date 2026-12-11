@@ -4,6 +4,10 @@ Flipper Zero-inspired ESP32 multi-RF platform running Bruce Firmware. Integrates
 
 By default, the **Marauder Mini** profile in Bruce Firmware expects 5 active-LOW directional/selection buttons (triggered when pulled to GND). Because **GPIO 34, 35, 36, and 39** on the ESP32-WROOM lack internal pull-up resistors, leaving them floating causes electrical noise to trigger phantom inputs—resulting in continuous menu scrolling and conflicts with **WebUI Navigator** commands.
 
+software path ; 
+Also , can go software branch of this repo and dowloand correct files esp32WROOM or esp32-s3 after uploud code or update code for spesific reason with IDE programs that your specical currently using editor programme for the microcontrollers. Can more easily path;  select the bruce-firmware website link "https://bruce.computer/flasher" and select the esp32 - esp32WROOM32ili9341 and connect your device for upload code to the esp32 . 
+
+
 To operate the board reliably without physical buttons or a joystick and control it directly via the WebUI, all 5 input pins are held constantly `HIGH` using external **10 kΩ pull-up resistors** connected to the **3.3V** rail:
 
 | Function | ESP32-WROOM Pin | Connection |
