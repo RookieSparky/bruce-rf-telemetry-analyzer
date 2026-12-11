@@ -49,7 +49,7 @@ This project relies on the following open-source firmware and hardware ecosystem
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
 
 
-<img width="335" height="163" alt="Screenshot 2026-12-11 at 03 59 03" src="https://github.com/user-attachments/assets/b0f2b413-877a-4e59-842d-13f22814e499" />
+
 
 <img width="392" height="247" alt="Screenshot 2026-12-11 at 04 00 14" src="https://github.com/user-attachments/assets/433572de-2e79-4013-b364-616ff70b26d4" />
 
