@@ -48,14 +48,16 @@ This project relies on the following open-source firmware and hardware ecosystem
 >
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
 
-
+Working RSSI : 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cd9cd8dd-50fe-4caf-a450-5e7b7ccfb7a4" height="220" alt="RF Telemetry Prototype 1" />
   &nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/936da6d1-c9fc-45da-8a38-2c057390f3e2" height="220" alt="RF Telemetry Prototype 2" />
 </p>
+
+
 ```text
 
 
-webui
+for open control center with wifi connection esp32 to IDE APP , serial monitor : webui
