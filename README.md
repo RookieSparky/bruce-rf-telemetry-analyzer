@@ -30,7 +30,7 @@ of this software and associated documentation files...
    ## Attribution
 
 If you use or adapt this project, attribution to the original
-author, Utku Gül, is appreciated.
+author, RookieSparky, is appreciated.
 
 <img width="1513" height="1172" alt="bruce2" src="https://github.com/user-attachments/assets/efac57a4-de25-420c-9c96-0ab004b6e813" />
 
