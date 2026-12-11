@@ -38,7 +38,8 @@ author, RookieSparky, is appreciated.
 
 -> KiCad files in the repo, there is their circuit photos : 
 
-<img width="1642" height="1106" alt="Ekran görüntüsü 2026-12-11 161107" src="https://github.com/user-attachments/assets/52394951-6dba-41d1-8dab-712b793d4071" />
+<img width="1202" height="572" alt="Ekran görüntüsü 2026-12-11 161938" src="https://github.com/user-attachments/assets/7f77d889-28f3-4b68-b497-79bd5bf21811" />
+
 
 <img width="1817" height="1120" alt="Ekran görüntüsü 2026-12-11 161021" src="https://github.com/user-attachments/assets/ceac83dd-bdfc-408e-aaa9-198622c708b4" />
 
