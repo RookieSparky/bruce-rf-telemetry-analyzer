@@ -48,7 +48,7 @@ This project relies on the following open-source firmware and hardware ecosystem
 >
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
 
-Working RSSI : 
+Working RSSI module cc1101: 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cd9cd8dd-50fe-4caf-a450-5e7b7ccfb7a4" height="220" alt="RF Telemetry Prototype 1" />
