@@ -48,10 +48,6 @@ This project relies on the following open-source firmware and hardware ecosystem
 >
 > Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/433572de-2e79-4013-b364-616ff70b26d4" height="230" alt="Screenshot 1" />
-  <img src="https://github.com/user-attachments/assets/ce17c8b5-1e69-424e-862f-5da5880abfdc" height="230" alt="Screenshot 2" />
-</p>
 
 
 <p align="center">
