@@ -37,6 +37,7 @@ author, RookieSparky, is appreciated.
 
 <img width="1642" height="1115" alt="bruce" src="https://github.com/user-attachments/assets/f15220c3-9cee-40a2-a894-3513f2d01a49" />
 
+Lithium-ion battery 3.6V - 3.7V with a capacity of 1200mAh that current is approprite for 2 nrf24 and esp32 module  . 
 -> KiCad files in the repo, there is their circuit photos : 
 
 <img width="1202" height="572" alt="Ekran görüntüsü 2026-12-11 161938" src="https://github.com/user-attachments/assets/7f77d889-28f3-4b68-b497-79bd5bf21811" />
